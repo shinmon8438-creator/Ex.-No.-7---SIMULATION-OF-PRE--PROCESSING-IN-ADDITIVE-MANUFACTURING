@@ -33,12 +33,9 @@
 
 
 ## Output:
-<img width="1098" height="649" alt="{C2777440-2E93-4D38-BC3C-F7DD81427DB1}" src="https://github.com/user-attachments/assets/7c8bb2b3-a5eb-42bb-9f51-4bbaa4f84f0a" />
-<img width="1097" height="613" alt="{8F02CEF9-175F-4908-ABCA-CF048086A9F6}" src="https://github.com/user-attachments/assets/50a55e36-38fc-47dd-8bdf-a6c7548f1449" />
-<img width="1103" height="612" alt="{978D4D1C-4DE8-403D-839D-84232040325C}" src="https://github.com/user-attachments/assets/fe3e52a4-6cf3-447b-90e4-92042d2f1d36" />
-<img width="1090" height="607" alt="{68678568-D0D0-4B91-8DA3-1E3E00FD4FBA}" src="https://github.com/user-attachments/assets/04018a61-a8df-4c70-bbfd-c2553112c2e5" />
-<img width="1081" height="607" alt="{3609258B-2A08-4023-A8CA-1C5F955212C2}" src="https://github.com/user-attachments/assets/bdd3ebe6-660d-4026-bd0f-ccf36eda303f" />
-<img width="1083" height="631" alt="{D7D004E8-FC7F-4670-A9DE-7F0A66A627D6}" src="https://github.com/user-attachments/assets/11730129-0041-4cfe-85f6-bdebdc15e744" />
+<img width="1087" height="737" alt="Screenshot 2026-12-06 161256" src="https://github.com/user-attachments/assets/eb0aa126-7fa9-4e1c-b0c1-bce66efd39e2" />
+<img width="1091" height="685" alt="Screenshot 2026-12-06 161317 - Copy - Copy" src="https://github.com/user-attachments/assets/c18e4c61-0cf3-4d40-85ab-48223689df11" />
+<img width="1075" height="775" alt="Screenshot 2026-12-06 161340 - Copy" src="https://github.com/user-attachments/assets/c5057ec1-0e4d-488f-9c8c-87a46ff000e2" />
 
 
 ### Name:NIKITHA R K
